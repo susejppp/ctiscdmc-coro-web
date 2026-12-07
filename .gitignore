@@ -1,0 +1,4 @@
+# Netlify state & local caches
+.netlify/
+.DS_Store
+Thumbs.db

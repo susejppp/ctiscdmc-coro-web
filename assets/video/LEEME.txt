@@ -1,0 +1,12 @@
+CÓMO AGREGAR TU VIDEO CENTRAL DE RENDERS
+========================================
+
+1. Cuando exportes tu video final de renders desde D5 Render, guárdalo en esta misma carpeta con el nombre exacto:
+   render-central.mp4
+
+   Ruta completa:
+   assets/video/render-central.mp4
+
+2. Recarga la página web: el escenario central detectará automáticamente el archivo y lo reproducirá en el marco principal 16:9.
+
+3. También puedes probar cualquier video temporalmente arrastrando el archivo .mp4 directo sobre el recuadro del video en la página web o usando el botón "Previsualizar video local (.mp4)".

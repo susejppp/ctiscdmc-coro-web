@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#181A13" />
+  <title>C.T.I.S.C.D.M.C · Complejo Turístico y de Intercambio Socio-Cultural de Los Médanos de Coro</title>
+  <meta name="description" content="Trabajo Especial de Grado · Diseño Integral · Escuela de Arquitectura URU · Complejo Turístico y de Intercambio Socio-Cultural de Los Médanos de Coro. Por Susej Pernalete (@susejp_)." />
+  <link rel="icon" type="image/png" href="assets/img/logo-tesis.png" />
+
+  <!-- Architectural Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Fixed Architectural Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-brand" aria-label="Inicio C.T.I.S.C.D.M.C">
+        <div class="nav-logo-wrap">
+          <img src="assets/img/logo-tesis.png" alt="Logo C.T.I.S.C.D.M.C" class="nav-logo" />
+        </div>
+        <div class="nav-brand-text">
+          <span class="nav-acronym">C.T.I.S.C.D.M.C</span>
+          <span class="nav-sub">T.E.G · DISEÑO INTEGRAL · CORO</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#video-central" class="nav-link nav-link--accent">Video</a>
+        <a href="#concepto" class="nav-link">Contexto</a>
+        <a href="#propuesta" class="nav-link">Propuesta</a>
+        <a href="#galeria" class="nav-link">Renders</a>
+        <a href="https://www.instagram.com/susejp_/" target="_blank" rel="noopener noreferrer" class="nav-link nav-link--ig-mobile">
+          Instagram · @susejp_
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.instagram.com/susejp_/" target="_blank" rel="noopener noreferrer" class="btn-ig-nav" aria-label="Instagram @susejp_">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+          <span>@susejp_</span>
+        </a>
+        <button class="btn-poster-nav" type="button" data-single-lightbox-src="assets/img/poster-oficial.jpg" data-single-lightbox-title="Póster Oficial de Tesis — Complejo Turístico y de Intercambio Socio-Cultural de Los Médanos de Coro" data-single-lightbox-meta="URU · ESCUELA DE ARQUITECTURA · DISEÑO INTEGRAL · 2026 C">
+          <span class="dot-gold"></span>
+          <span>Póster</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO · MONUMENTAL ARCHITECTURAL COVER (MOBILE-FIRST QR)
+         ========================================================= -->
+    <section class="hero" id="inicio">
+      <div class="hero-backdrop">
+        <img src="assets/img/render-08-panoramica-maestra.jpg" alt="Vista aérea panorámica del Complejo Turístico y de Intercambio Socio-Cultural de Los Médanos de Coro" class="hero-bg-img" id="heroBgImg" fetchpriority="high" decoding="async" />
+        <div class="hero-veil"></div>
+        <div class="hero-grid-overlay" aria-hidden="true"></div>
+      </div>
+
+      <!-- Architectural Coordinate Compass (Desktop) -->
+      <div class="hero-compass" aria-hidden="true">
+        <svg viewBox="0 0 120 120" width="94" height="94" fill="none">
+          <circle cx="60" cy="60" r="52" stroke="rgba(212,188,125,0.35)" stroke-width="1" stroke-dasharray="3 4" />
+          <circle cx="60" cy="60" r="34" stroke="rgba(212,188,125,0.22)" stroke-width="1" />
+          <line x1="60" y1="6" x2="60" y2="114" stroke="rgba(212,188,125,0.25)" stroke-width="1" />
+          <line x1="6" y1="60" x2="114" y2="60" stroke="rgba(212,188,125,0.25)" stroke-width="1" />
+          <polygon points="60,12 65,30 60,26 55,30" fill="#D4BC7D" transform="rotate(23 60 60)" />
+        </svg>
+        <span class="compass-label">N 23°</span>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top-meta reveal">
+          <span class="badge-di">DI</span>
+          <span class="meta-divider"></span>
+          <span class="meta-mono">UNIVERSIDAD RAFAEL URDANETA · ESCUELA DE ARQUITECTURA · DISEÑO INTEGRAL · T.E.G.</span>
+        </div>
+
+        <div class="hero-main-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title reveal">
+              COMPLEJO TURÍSTICO<br />
+              Y DE INTERCAMBIO<br />
+              SOCIO-CULTURAL
+            </h1>
+            <p class="hero-subtitle reveal">De los Médanos de Coro</p>
+
+            <!-- Author & Instagram Credit directly below title -->
+            <div class="hero-author-bar reveal">
+              <span class="hero-author-label">POR</span>
+              <strong class="hero-author-name">Susej Pernalete</strong>
+              <span class="hero-author-sep" aria-hidden="true">·</span>
+              <a href="https://www.instagram.com/susejp_/" target="_blank" rel="noopener noreferrer" class="hero-ig-pill">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+                <span>@susejp_</span>
+              </a>
+            </div>
+
+            <p class="hero-lead reveal">
+              Propuesta urbano-arquitectónica de borde para la articulación del tejido residencial de Coro con el Parque Nacional Los Médanos, consolidando un nodo bioclimático de encuentro ciudadano, cultura y paisaje xerófilo.
+            </p>
+
+            <div class="hero-cta-row reveal">
+              <a href="#video-central" class="btn-primary">
+                <span class="btn-play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><polygon points="6,4 20,12 6,20" /></svg>
+                </span>
+                <span>Video Central de Renders</span>
+              </a>
+              <a href="#propuesta" class="btn-ghost">
+                <span>Explorar Plan Maestro</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-emblem-card reveal">
+            <div class="emblem-corners" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="emblem-logo-stage">
+              <img src="assets/img/logo-tesis.png" alt="Emblema oficial C.T.I.S.C.D.M.C" class="emblem-logo-img" />
+            </div>
+            <div class="emblem-body">
+              <div class="emblem-meta">
+                <span class="emblem-code">C.T.I.S.C.D.M.C</span>
+                <span class="emblem-loc">Av. Los Médanos · Coro, Falcón</span>
+              </div>
+              <div class="emblem-palette" aria-label="Paleta cromática del proyecto">
+                <span style="--sw:#EFE4D8" title="Arena Médanos #EFE4D8"></span>
+                <span style="--sw:#B99E59" title="Ocre Duna #B99E59"></span>
+                <span style="--sw:#656248" title="Tierra Oliva #656248"></span>
+                <span style="--sw:#3B3E2A" title="Cardón Oscuro #3B3E2A"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architectural Telemetry Strip -->
+        <div class="hero-telemetry reveal">
+          <div class="telemetry-item">
+            <span class="telemetry-label">EMPLAZAMIENTO</span>
+            <span class="telemetry-value">Coro · Falcón, VE</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-label">COORDENADAS</span>
+            <span class="telemetry-value mono">11°25'N · 69°40'W</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-label">ESCALAS</span>
+            <span class="telemetry-value mono">1:1000 · 1:500</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-label">PERÍODO</span>
+            <span class="telemetry-value mono">URU · 2026 C</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#video-central" class="scroll-cue" aria-label="Bajar al video central">
+        <span class="scroll-cue-text">SCROLL</span>
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         01 · ESCENARIO CENTRAL DE VIDEO DE RENDERS (EN BLANCO)
+         ========================================================= -->
+    <section class="section-cinema" id="video-central">
+      <div class="container">
+        <div class="cinema-header reveal">
+          <div class="section-kicker section-kicker--light">
+            <span class="kicker-num">01</span>
+            <span class="kicker-rule"></span>
+            <span class="kicker-text">PROYECCIÓN PRINCIPAL · RECORRIDO VIRTUAL</span>
+          </div>
+          <div class="cinema-title-row">
+            <h2 class="section-title section-title--light">
+              Video Central <em>de Renders</em>
+            </h2>
+            <div class="cinema-spec-pills">
+              <span class="spec-pill">16 : 9 WIDESCREEN</span>
+              <span class="spec-pill">D5 RENDER</span>
+              <span class="spec-pill spec-pill--status" id="videoStatusPill">PRÓXIMAMENTE</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Monumental 16:9 Blank Video Stage (Ready for when user sends final render video) -->
+        <div class="cinema-frame reveal" id="cinemaFrame">
+          <div class="vf-corner vf-tl" aria-hidden="true"></div>
+          <div class="vf-corner vf-tr" aria-hidden="true"></div>
+          <div class="vf-corner vf-bl" aria-hidden="true"></div>
+          <div class="vf-corner vf-br" aria-hidden="true"></div>
+
+          <!-- Hidden until assets/video/render-central.mp4 is added -->
+          <video id="centralVideo" class="central-video" controls playsinline preload="metadata" poster="assets/img/render-01-alas-curvas.jpg"></video>
+
+          <!-- Clean Blank Architectural Cinema Stage -->
+          <div class="video-blank-stage" id="videoBlankStage">
+            <svg class="dune-topo-bg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path d="M-40,510 C220,420 430,585 710,495 C960,415 1090,470 1240,420" fill="none" stroke="rgba(212,188,125,0.16)" stroke-width="1.2" />
+              <path d="M-40,555 C260,465 460,625 760,535 C990,465 1110,510 1240,465" fill="none" stroke="rgba(212,188,125,0.12)" stroke-width="1" />
+              <path d="M-40,600 C300,515 510,655 810,575 C1030,515 1130,550 1240,515" fill="none" stroke="rgba(212,188,125,0.08)" stroke-width="1" />
+              <path d="M-40,185 C210,120 480,235 760,150 C980,85 1120,140 1240,115" fill="none" stroke="rgba(212,188,125,0.08)" stroke-width="1" />
+            </svg>
+
+            <div class="stage-hud stage-hud--top" aria-hidden="true">
+              <span>REC · STANDBY</span>
+              <span>C.T.I.S.C.D.M.C · CORO</span>
+              <span>16 : 9 · D5 RENDER</span>
+            </div>
+
+            <div class="blank-center">
+              <div class="blank-play-ring" aria-hidden="true">
+                <div class="blank-play-inner">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <polygon points="8,5 20,12 8,19" />
+                  </svg>
+                </div>
+              </div>
+              <span class="blank-tag">ESPACIO RESERVADO · VIDEO CENTRAL</span>
+              <h3 class="blank-heading">Recorrido Arquitectónico de Renders</h3>
+              <p class="blank-desc">
+                Espacio en blanco preparado para integrar el video final del proyecto.
+              </p>
+            </div>
+
+            <div class="stage-hud stage-hud--bottom" aria-hidden="true">
+              <span>ASPECT 16:9</span>
+              <span>DISEÑO INTEGRAL · T.E.G.</span>
+              <span>ESC. 1:1000 / 1:500</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Reel Chapters Strip -->
+        <div class="cinema-chapters reveal">
+          <div class="chapter-item">
+            <span class="chapter-idx">01</span>
+            <div>
+              <strong>Inserción Urbana</strong>
+              <span>Aproximación desde Av. Los Médanos</span>
+            </div>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-idx">02</span>
+            <div>
+              <strong>Eco-Borde Xerófilo</strong>
+              <span>Transición verde frente a los vientos alisios</span>
+            </div>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-idx">03</span>
+            <div>
+              <strong>Plaza &amp; Fuente Central</strong>
+              <span>Corazón peatonal abrazado por dos alas curvas</span>
+            </div>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-idx">04</span>
+            <div>
+              <strong>Escala Humana</strong>
+              <span>Terrazas mirador, sombra propia y vida cultural</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02 · CONTEXTO TERRITORIAL Y EMPLAZAMIENTO
+         ========================================================= -->
+    <section class="section-paper" id="concepto">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="kicker-num">02</span>
+            <span class="kicker-rule"></span>
+            <span class="kicker-text">CONTEXTO TERRITORIAL Y CONCEPTO</span>
+          </div>
+          <h2 class="section-title">
+            Diálogo entre la <em>Ciudad</em> y las <em>Dunas</em>
+          </h2>
+        </div>
+
+        <div class="context-grid">
+          <div class="context-narrative reveal">
+            <p class="lead-editorial">
+              Emplazado en el borde norte de <strong>Santa Ana de Coro</strong>, en la intersección estratégica de la <strong>Av. Los Médanos</strong> con los sectores <em>Barrio Concordia, Pantano Arriba y San Juan Bosco</em>, el proyecto responde a la fricción histórica entre la expansión urbana y el avance eólico de los médanos.
+            </p>
+            <p class="body-editorial">
+              En lugar de oponer una barrera rígida al desierto, el <strong>Complejo Turístico y de Intercambio Socio-Cultural (C.T.I.S.C.D.M.C.)</strong> actúa como una bisagra orgánica: su volumetría curva y escalonada imita la topografía móvil de las dunas, canalizando la ventilación cruzada, ofreciendo sombra propia y activando una red continua de plazas, cultura y recreación para residentes y visitantes.
+            </p>
+
+            <div class="pillars-list">
+              <div class="pillar-card">
+                <span class="pillar-num">I</span>
+                <div>
+                  <h3>Arquitectura Bioclimática Árida</h3>
+                  <p>Volúmenes escalonados tipo duna que generan auto-sombreado y filtran los vientos alisios dominantes.</p>
+                </div>
+              </div>
+              <div class="pillar-card">
+                <span class="pillar-num">II</span>
+                <div>
+                  <h3>Intercambio Turístico &amp; Comunitario</h3>
+                  <p>Integra cultura, gastronomía local, biblioteca, auditorio y espacios deportivos abiertos al tejido barrial.</p>
+                </div>
+              </div>
+              <div class="pillar-card">
+                <span class="pillar-num">III</span>
+                <div>
+                  <h3>Paisaje Xerófilo Estructurante</h3>
+                  <p>Eco-borde verde de arborización adaptada al clima semiárido de Falcón que consolida el confort térmico peatonal.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="context-map-col reveal">
+            <figure class="arch-plate arch-plate--map">
+              <div class="plate-topbar">
+                <span>LOCALIZACIÓN MACRO · MESO · MICRO</span>
+                <span class="mono">VE → FALCÓN → CORO</span>
+              </div>
+              <div class="plate-img-wrap" data-single-lightbox-src="assets/img/mapa-coro-falcon.jpg" data-single-lightbox-title="Mapa de Localización — Venezuela, Estado Falcón y Ciudad de Coro" data-single-lightbox-meta="EMPLAZAMIENTO TERRITORIAL · C.T.I.S.C.D.M.C">
+                <img src="assets/img/mapa-coro-falcon.jpg" alt="Mapa de ubicación en Venezuela, Estado Falcón y ciudad de Coro" loading="lazy" decoding="async" />
+                <div class="plate-zoom-hint">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
+                  <span>Ampliar mapa</span>
+                </div>
+              </div>
+              <figcaption class="plate-caption">
+                Ubicación del área de estudio en Santa Ana de Coro, articulando Pantano Abajo, Sector Chimpire, Barrio Concordia y el acceso principal hacia Los Médanos.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 · PROPUESTA URBANA (SOLO 1:1000 PLANTA URBANA & 1:500)
+         ========================================================= -->
+    <section class="section-sand" id="propuesta">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-kicker">
+              <span class="kicker-num">03</span>
+              <span class="kicker-rule"></span>
+              <span class="kicker-text">PLANIMETRÍA DE DISEÑO · INTERVENCIÓN</span>
+            </div>
+            <h2 class="section-title">
+              Propuesta Urbana <em>1:1000</em> &amp; <em>1:500</em>
+            </h2>
+          </div>
+
+          <div class="tab-bar" role="tablist" aria-label="Escalas de la propuesta">
+            <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-plan-tab="tecnico1000">
+              <span class="tab-num">1:1000</span> Planta Urbana
+            </button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-plan-tab="conjunto500">
+              <span class="tab-num">1:500</span> Conjunto Central
+            </button>
+          </div>
+        </div>
+
+        <div class="plan-showcase reveal">
+          <div class="plan-canvas-card">
+            <div class="plate-topbar">
+              <span id="planPlateTitle">PLANTA DE CONJUNTO URBANO · PROPUESTA GENERAL · ESCALA 1:1000</span>
+              <div class="plate-topbar-right">
+                <span class="scale-pill" id="planScalePill">ESC. 1 : 1000</span>
+                <button type="button" class="btn-plate-expand" id="planExpandBtn">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
+                  <span>Inspeccionar</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="plan-viewport" id="planViewport">
+              <img src="assets/img/plan-tecnico-1000.jpg" alt="Planta Urbana Propuesta Escala 1:1000" id="planActiveImg" loading="lazy" decoding="async" />
+            </div>
+
+            <div class="plan-footer-strip">
+              <p id="planCaption">
+                Planta técnica de intervención mostrando la estructura vial jerarquizada, el sistema de áreas verdes continuas, las manzanas de borde recalificadas y la inserción directa del complejo frente a la Av. Los Médanos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 · GALERÍA DE RENDERS (8 VISTAS SELECCIONADAS)
+         ========================================================= -->
+    <section class="section-paper" id="galeria">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-kicker">
+              <span class="kicker-num">04</span>
+              <span class="kicker-rule"></span>
+              <span class="kicker-text">VISUALIZACIÓN ARQUITECTÓNICA · D5 RENDER</span>
+            </div>
+            <h2 class="section-title">
+              Galería de <em>Renders</em>
+            </h2>
+          </div>
+          <p class="section-aside-note">
+            Toca cualquier render para verlo en pantalla completa y deslizar entre las 8 vistas.
+          </p>
+        </div>
+
+        <div class="gallery-bento">
+          <figure class="gallery-card gallery-card--wide reveal" data-gallery-src="assets/img/render-01-alas-curvas.jpg" data-gallery-title="Alas Curvas y Plaza Central — Complejo C.T.I.S.C.D.M.C." data-gallery-meta="RENDER 01 · VOLUMETRÍA PRINCIPAL ESCALONADA">
+            <img src="assets/img/render-01-alas-curvas.jpg" alt="Vista aérea cercana de las dos alas curvas del complejo abrazando la plaza circular con fuente" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-01</span>
+              <h3>Alas Curvas &amp; Plaza Central</h3>
+              <p>Volúmenes escalonados tipo duna abrazando la plaza de la fuente</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--tall reveal" data-gallery-src="assets/img/render-02-complejo-aerea.jpg" data-gallery-title="Implantación del Conjunto y Estacionamiento Integrado" data-gallery-meta="RENDER 02 · CONJUNTO ARQUITECTÓNICO Y PAISAJE">
+            <img src="assets/img/render-02-complejo-aerea.jpg" alt="Vista aérea dorada del complejo arquitectónico, senderos orgánicos y estacionamiento arborizado" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-02</span>
+              <h3>Conjunto &amp; Paisaje Xerófilo</h3>
+              <p>Integración orgánica de accesos peatonales y estacionamiento</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-gallery-src="assets/img/render-03-parque-fuente.jpg" data-gallery-title="Parque Radial y Fuente Comunitaria" data-gallery-meta="RENDER 03 · RED DE ESPACIOS PÚBLICOS">
+            <img src="assets/img/render-03-parque-fuente.jpg" alt="Render aéreo del parque radial con fuente circular y pavimento hexagonal" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-03</span>
+              <h3>Parque Radial &amp; Fuente</h3>
+              <p>Pavimento hexagonal permeable y bolsillos de sombra</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-gallery-src="assets/img/render-04-redoma-acceso.jpg" data-gallery-title="Redoma Urbana y Nodo de Transición Vial" data-gallery-meta="RENDER 04 · REESTRUCTURACIÓN VIAL">
+            <img src="assets/img/render-04-redoma-acceso.jpg" alt="Vista aérea de la redoma urbana ajardinada con fuente sobre la avenida principal" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-04</span>
+              <h3>Redoma &amp; Nodo de Acceso</h3>
+              <p>Articulación vial con isleta peatonal y fuente central</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-gallery-src="assets/img/render-05-bulevar-medanos.jpg" data-gallery-title="Bulevar Arborizado — Av. Los Médanos" data-gallery-meta="RENDER 05 · MOVILIDAD Y CONFORT TÉRMICO">
+            <img src="assets/img/render-05-bulevar-medanos.jpg" alt="Perspectiva del bulevar principal con isla central arborizada y aceras doradas" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-05</span>
+              <h3>Bulevar Av. Los Médanos</h3>
+              <p>Eje arborizado con sombra continua y bordes peatonales</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-gallery-src="assets/img/render-06-trama-urbana.jpg" data-gallery-title="Trama Residencial Recalificada y Corredores Peatonales" data-gallery-meta="RENDER 06 · RECALIFICACIÓN MORFOLÓGICA">
+            <img src="assets/img/render-06-trama-urbana.jpg" alt="Vista aérea de manzanas residenciales en U con patios internos y arborización" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-06</span>
+              <h3>Trama Urbana &amp; Patios</h3>
+              <p>Manzanas recalificadas con paseos internos sombreados</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--tall reveal" data-gallery-src="assets/img/render-07-canchas-barrio.jpg" data-gallery-title="Equipamiento Deportivo y Plazas Comunitarias" data-gallery-meta="RENDER 07 · ESPACIO PÚBLICO BARRIAL">
+            <img src="assets/img/render-07-canchas-barrio.jpg" alt="Vista aérea de las canchas deportivas comunitarias rodeadas de vegetación" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-07</span>
+              <h3>Equipamiento Deportivo</h3>
+              <p>Canchas integradas a la red peatonal del sector</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--wide reveal" data-gallery-src="assets/img/render-08-panoramica-maestra.jpg" data-gallery-title="Panorámica Integral del Plan Maestro Urbano — Coro, Falcón" data-gallery-meta="RENDER 08 · VISIÓN GENERAL ESCALA 1:1000">
+            <img src="assets/img/render-08-panoramica-maestra.jpg" alt="Vista panorámica general del plan maestro urbano en hora dorada" loading="lazy" decoding="async" />
+            <figcaption class="gallery-overlay">
+              <span class="gallery-code">R-08</span>
+              <h3>Panorámica del Plan Maestro</h3>
+              <p>Continuidad espacial desde la ciudad hasta el borde de Los Médanos</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER INSTITUCIONAL · URU · T.E.G. 2026 C + INSTAGRAM
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-box">
+            <img src="assets/img/logo-tesis.png" alt="Logo C.T.I.S.C.D.M.C" loading="lazy" />
+          </div>
+          <div>
+            <span class="footer-acronym">C.T.I.S.C.D.M.C</span>
+            <p class="footer-project-name">
+              Complejo Turístico y de Intercambio Socio-Cultural de Los Médanos de Coro
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-institution">
+          <span class="uru-mark">URU</span>
+          <div>
+            <strong>Universidad Rafael Urdaneta</strong>
+            <span>Facultad de Ingeniería · Escuela de Arquitectura</span>
+            <span>Cátedra de Urbanismo · Diseño Integral (T.E.G.)</span>
+          </div>
+        </div>
+
+        <div class="footer-meta">
+          <div class="footer-meta-row">
+            <span>AUTOR</span>
+            <strong>Susej Pernalete</strong>
+          </div>
+          <div class="footer-meta-row">
+            <span>INSTAGRAM</span>
+            <a href="https://www.instagram.com/susejp_/" target="_blank" rel="noopener noreferrer" class="footer-ig-inline">@susejp_</a>
+          </div>
+          <div class="footer-meta-row">
+            <span>UBICACIÓN</span>
+            <strong>Coro · Estado Falcón</strong>
+          </div>
+          <div class="footer-meta-row">
+            <span>PERÍODO</span>
+            <strong class="mono">2026 C</strong>
+          </div>
+
+          <div class="footer-cta-group">
+            <a href="https://www.instagram.com/susejp_/" target="_blank" rel="noopener noreferrer" class="btn-footer-ig">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+              <span>@susejp_</span>
+            </a>
+            <button type="button" class="btn-footer-poster" data-single-lightbox-src="assets/img/poster-oficial.jpg" data-single-lightbox-title="Póster Oficial de Tesis — C.T.I.S.C.D.M.C" data-single-lightbox-meta="DISEÑO INTEGRAL · T.E.G. · URU 2026 C">
+              Ver Póster Oficial →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>DI · Trabajo Especial de Grado · Diseño Integral · Arquitectura</span>
+        <a href="#inicio" class="back-to-top">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MOBILE FLOATING QUICK-ACTION DOCK (EXPERIENCIA QR)
+       ========================================================= -->
+  <nav class="mobile-dock" aria-label="Accesos rápidos móvil">
+    <a href="#video-central" class="dock-item" data-dock-target="video-central">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="6,4 20,12 6,20" /></svg>
+      <span>Video</span>
+    </a>
+    <a href="#propuesta" class="dock-item" data-dock-target="propuesta">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" /><line x1="8" y1="2" x2="8" y2="18" /><line x1="16" y1="6" x2="16" y2="22" /></svg>
+      <span>Planos</span>
+    </a>
+    <a href="#galeria" class="dock-item" data-dock-target="galeria">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><polyline points="21 15 16 10 5 21" /></svg>
+      <span>Renders</span>
+    </a>
+    <button type="button" class="dock-item dock-item--poster" data-single-lightbox-src="assets/img/poster-oficial.jpg" data-single-lightbox-title="Póster Oficial de Tesis — C.T.I.S.C.D.M.C" data-single-lightbox-meta="URU · ESCUELA DE ARQUITECTURA · DISEÑO INTEGRAL · 2026 C">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="2" width="16" height="20" rx="2" /><line x1="8" y1="7" x2="16" y2="7" /><line x1="8" y1="11" x2="16" y2="11" /><line x1="8" y1="15" x2="12" y2="15" /></svg>
+      <span>Póster</span>
+    </button>
+  </nav>
+
+  <!-- =========================================================
+       ARCHITECTURAL FULLSCREEN LIGHTBOX (MODO ÚNICO / GALERÍA)
+       ========================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visor de imágenes arquitectónicas">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-shell">
+      <div class="lightbox-header">
+        <div class="lightbox-titles">
+          <span class="lightbox-meta mono" id="lightboxMeta"></span>
+          <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        </div>
+        <div class="lightbox-tools">
+          <span class="lightbox-counter mono" id="lightboxCounter"></span>
+          <button type="button" class="lb-btn" id="lbZoomBtn" aria-label="Hacer zoom">Zoom 2x</button>
+          <button type="button" class="lb-btn lb-btn--close" id="lbCloseBtn" aria-label="Cerrar visor">✕</button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage" id="lightboxStage">
+        <button type="button" class="lb-nav lb-nav--prev" id="lbPrevBtn" aria-label="Imagen anterior">‹</button>
+        <div class="lightbox-img-scroller" id="lightboxScroller">
+          <img src="" alt="" id="lightboxImg" />
+        </div>
+        <button type="button" class="lb-nav lb-nav--next" id="lbNextBtn" aria-label="Imagen siguiente">›</button>
+      </div>
+      <div class="lightbox-touch-hint" id="lightboxHint">Toca la imagen para acercar (Zoom 2x)</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
