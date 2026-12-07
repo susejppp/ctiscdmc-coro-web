@@ -102,6 +102,34 @@
   revealAboveOrInView();
   updateScrollSpy();
 
+  /* ---------- 2b. Central Render Video Player ---------- */
+  const centralVideo = document.getElementById('centralVideo');
+  const videoPlayCover = document.getElementById('videoPlayCover');
+  const videoStatusPill = document.getElementById('videoStatusPill');
+
+  if (videoPlayCover && centralVideo) {
+    videoPlayCover.addEventListener('click', () => {
+      centralVideo.controls = true;
+      videoPlayCover.classList.add('is-hidden');
+      centralVideo.play().catch(() => {});
+    });
+
+    centralVideo.addEventListener('play', () => {
+      centralVideo.controls = true;
+      videoPlayCover.classList.add('is-hidden');
+      if (videoStatusPill) videoStatusPill.textContent = 'REPRODUCIENDO';
+    });
+
+    centralVideo.addEventListener('pause', () => {
+      if (videoStatusPill && !centralVideo.ended) videoStatusPill.textContent = 'PAUSADO';
+    });
+
+    centralVideo.addEventListener('ended', () => {
+      videoPlayCover.classList.remove('is-hidden');
+      if (videoStatusPill) videoStatusPill.textContent = 'VER DE NUEVO';
+    });
+  }
+
   /* ---------- 3. Master Plan Scale Switcher (ONLY 1:1000 & 1:500) ---------- */
   const planData = {
     tecnico1000: {

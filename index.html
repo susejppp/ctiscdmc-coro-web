@@ -202,22 +202,37 @@
             <div class="cinema-spec-pills">
               <span class="spec-pill">16 : 9 WIDESCREEN</span>
               <span class="spec-pill">D5 RENDER</span>
-              <span class="spec-pill spec-pill--status" id="videoStatusPill">PRÓXIMAMENTE</span>
+              <span class="spec-pill spec-pill--ready" id="videoStatusPill">VIDEO DISPONIBLE</span>
             </div>
           </div>
         </div>
 
-        <!-- Monumental 16:9 Blank Video Stage (Ready for when user sends final render video) -->
-        <div class="cinema-frame reveal" id="cinemaFrame">
+        <!-- Monumental 16:9 Video Stage -->
+        <div class="cinema-frame has-video reveal" id="cinemaFrame">
           <div class="vf-corner vf-tl" aria-hidden="true"></div>
           <div class="vf-corner vf-tr" aria-hidden="true"></div>
           <div class="vf-corner vf-bl" aria-hidden="true"></div>
           <div class="vf-corner vf-br" aria-hidden="true"></div>
 
-          <!-- Hidden until assets/video/render-central.mp4 is added -->
-          <video id="centralVideo" class="central-video" controls playsinline preload="metadata" poster="assets/img/render-01-alas-curvas.jpg"></video>
+          <video id="centralVideo" class="central-video" playsinline preload="metadata" poster="assets/img/render-01-alas-curvas.jpg">
+            <source src="assets/video/render-central.mp4" type="video/mp4" />
+            Tu navegador no soporta reproducción de video HTML5.
+          </video>
 
-          <!-- Clean Blank Architectural Cinema Stage -->
+          <!-- Architectural Click-to-Play Cover Overlay -->
+          <button type="button" class="video-play-cover" id="videoPlayCover" aria-label="Reproducir video central de renders">
+            <span class="play-cover-ring">
+              <span class="play-cover-btn">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                  <polygon points="7,4 21,12 7,20" />
+                </svg>
+              </span>
+            </span>
+            <span class="play-cover-label">REPRODUCIR RECORRIDO VIRTUAL</span>
+            <span class="play-cover-sub">C.T.I.S.C.D.M.C · Los Médanos de Coro</span>
+          </button>
+
+          <!-- Clean Blank Fallback Stage -->
           <div class="video-blank-stage" id="videoBlankStage">
             <svg class="dune-topo-bg" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
               <path d="M-40,510 C220,420 430,585 710,495 C960,415 1090,470 1240,420" fill="none" stroke="rgba(212,188,125,0.16)" stroke-width="1.2" />
