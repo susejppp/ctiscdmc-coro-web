@@ -1619,18 +1619,18 @@ section[id] { scroll-margin-top: 76px; }
   .gallery-overlay h3 { font-size: 0.95rem; }
   .gallery-overlay p { font-size: 0.76rem; }
 
-  /* Footer safe clearance above floating dock */
-  .footer { padding: 2.8rem 0 calc(5.8rem + env(safe-area-inset-bottom, 0px)); }
+  /* Footer safe clearance above floating dock + Netlify badge */
+  .footer { padding: 2.8rem 0 calc(8.4rem + env(safe-area-inset-bottom, 0px)); }
   .footer-cta-group { flex-direction: column; }
   .btn-footer-ig,
   .btn-footer-poster { width: 100%; justify-content: center; text-align: center; }
 
-  /* Floating Mobile QR Dock */
+  /* Floating Mobile QR Dock (positioned cleanly above Netlify badge) */
   .mobile-dock {
     position: fixed;
     left: 0.85rem;
     right: 0.85rem;
-    bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    bottom: calc(3.55rem + env(safe-area-inset-bottom, 0px));
     z-index: 1050;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
